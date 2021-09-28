@@ -8,3 +8,6 @@
 #### Nivel 4
 
 Esto es una prueba de un texto en Markdown...
+Esto no es un salto de linea
+
+Esto sí es un salto de linea
