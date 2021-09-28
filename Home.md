@@ -28,5 +28,5 @@ Esta es una lista enumerada
 Esta **palabra** estará en negrita porque se considera **importante**  
 Si solo se pone *un* asterisco, se resalta en *cursvia*
 
-Vamos a **resaltar** un texto
+Vamos a **resaltar** un texto  
 ![](https://github.com/amayorga27/Mecatronica-TEST/blob/main/Logo-urjc.png)
