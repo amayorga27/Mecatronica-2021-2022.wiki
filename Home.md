@@ -14,3 +14,13 @@ Esto sí es un salto de linea
 
 También se puede saltar de linea si dejas dos espacios de blanco al final  
 Esto estará en otra linea
+
+Lista de tareas a realizar:  
+* Tarea 1  
+* Tarea 2
+*Tarea 3
+
+Esta es una lista enumerada  
+1. Esto es el primero  
+2. Esto el segundo
+3. Esto el tercero
