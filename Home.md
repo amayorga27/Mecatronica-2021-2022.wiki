@@ -41,3 +41,8 @@ Instrucciones
    Instruccion 1
    Instruccion 2
 ```
+
+```python
+def hola(a):
+   print("Hola, esto es un codigo de python")
+```
