@@ -5,8 +5,9 @@ Comenzaré haciendo los ejericios propuestos en [L2: Wiki. Diseño 2D. Inkscape]
 Este primer ejercicio consiste en hacer esta cabeza de robot, sin usar la técnica de calcado, sino utilizando las herramientas que nos ofrece "Inkscape"
 
 
-
+![](https://github.com/amayorga27/Mecatronica-2021-2022/blob/main/Images/Reto-1.png)
 
 Y aquí dejo el resultado de mi intento
 
+![](https://github.com/amayorga27/Mecatronica-2021-2022/blob/main/Images/MiReto1.png)
 
