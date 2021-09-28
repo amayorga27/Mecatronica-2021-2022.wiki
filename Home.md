@@ -30,3 +30,7 @@ Si solo se pone *un* asterisco, se resalta en *cursvia*
 
 Vamos a **resaltar** un texto  
 ![](https://github.com/amayorga27/Mecatronica-TEST/blob/main/Logo-urjc.png)
+
+
+
+Hoy vamos a usar el programa [Inkscape](Inkscape.org\)
