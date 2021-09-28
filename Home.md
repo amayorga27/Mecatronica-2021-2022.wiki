@@ -17,8 +17,8 @@ Esto estará en otra linea
 
 Lista de tareas a realizar:  
 * Tarea 1  
-* Tarea 2  
-*Tarea 3
+* Tarea 2
+* Tarea 3
 
 Esta es una lista enumerada  
 1. Esto es el primero  
