@@ -1,8 +1,10 @@
 
 # Esto es un encabezado de Nivel 1
 
-## Este es de Nivel 2
+## Nivel 2
 
-### Este de Nivel 3
+### Nivel 3
 
-#### Y este de Nivel 4
+#### Nivel 4
+
+Esto es una prueba de un texto en Markdown...
