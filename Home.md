@@ -34,3 +34,10 @@ Vamos a **resaltar** un texto
 
 
 Hoy vamos a usar el programa [Inkscape](http://inkscape.org/)
+
+```
+Esto si que tiene        espacios
+Instrucciones
+   Instruccion 1
+   Instruccion 2
+```
