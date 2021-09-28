@@ -33,4 +33,4 @@ Vamos a **resaltar** un texto
 
 
 
-Hoy vamos a usar el programa [Inkscape](http:://inkscape.org\)
+Hoy vamos a usar el programa [Inkscape](http://inkscape.org\)
