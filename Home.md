@@ -24,3 +24,6 @@ Esta es una lista enumerada
 1. Esto es el primero  
 2. Esto el segundo
 3. Esto el tercero
+
+Esta **palabra** estará en negrita porque se considera **importante**  
+Si solo se pone *un* asterisco, se resalta en *cursvia*
