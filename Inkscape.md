@@ -18,7 +18,13 @@ Y aquí dejo el resultado de mi intento
 ![](https://github.com/amayorga27/Mecatronica-2021-2022/blob/main/Images/MiReto2.png)
 
 ## Reto 3: Eslabón con medidas
-En estep tercer reto tendremos que dibujar un eslabón similar al anterior, solo que esta vez con las dimensiones exactas, añadiendo en una capa diferente las marcas de las medidas.
+En este tercer reto tendremos que dibujar un eslabón similar al anterior, solo que esta vez con las dimensiones exactas, añadiendo en una capa diferente las marcas de las medidas.
 ![](https://github.com/amayorga27/Mecatronica-2021-2022/blob/main/Images/Reto-3.png)
 Y aquí dejo el resultado de mi intento
 ![](https://github.com/amayorga27/Mecatronica-2021-2022/blob/main/Images/MiReto3.png)
+
+## Reto 4: Cadena Cinemática
+Como cuarto reto tendremos que dibujar la siguiente cadena cinemática, usando el eslabón del reto 3 (Mismas dimensiones).
+![](https://github.com/amayorga27/Mecatronica-2021-2022/blob/main/Images/Reto-4.png)
+Y aquí dejo el resultado de mi intento
+![](https://github.com/amayorga27/Mecatronica-2021-2022/blob/main/Images/MiReto4.png)
