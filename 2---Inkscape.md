@@ -28,3 +28,9 @@ Como cuarto reto tendremos que dibujar la siguiente cadena cinemática, usando e
 ![](https://github.com/amayorga27/Mecatronica-2021-2022/blob/main/Images/Reto-4.png)
 Y aquí dejo el resultado de mi intento
 ![](https://github.com/amayorga27/Mecatronica-2021-2022/blob/main/Images/MiReto4.png)
+
+## Reto 5: Calcando a Pepper
+En este último reto se propone crear nuestro propio robot Pepper, usando la técnica de calcado. Para ello utilizaremos la siguiente imagen para ponerla en una capa inferior e ir dibujando encima.
+![](https://github.com/amayorga27/Mecatronica-2021-2022/blob/main/Images/Reto-5.png)
+Y aquí dejo el resultado de mi intento
+![](https://github.com/amayorga27/Mecatronica-2021-2022/blob/main/Images/MiReto5.png)
